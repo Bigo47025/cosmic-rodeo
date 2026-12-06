@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Cosmic Rodeo · retro UFO-defense game</title>
+  <meta name="description" content="A retro arcade game: play a space cowboy defending the ranch: shoot the UFOs before they beam up your cows. Keyboard and touch. Runs in your browser.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>COSMIC <span>RODEO</span></h1>
+      <p>Protect the herd. Shoot the saucers before they beam your cows away.</p>
+    </header>
+    <div class="screen">
+      <canvas id="c" width="960" height="600" aria-label="Cosmic Rodeo game screen"></canvas>
+    </div>
+    <div class="pad" aria-label="Touch controls">
+      <button data-hold="left" aria-label="Move left">◀</button>
+      <button data-hold="fire" class="fire" aria-label="Fire">FIRE</button>
+      <button data-hold="right" aria-label="Move right">▶</button>
+    </div>
+    <div class="row">
+      <button id="pauseBtn" type="button">Pause (P)</button>
+      <button id="muteBtn" type="button">Sound: on</button>
+    </div>
+    <section class="how">
+      <h2>How to play</h2>
+      <ul>
+        <li><b>Move</b> with <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd>. <b>Fire</b> with <kbd>Space</kbd>. Pause with <kbd>P</kbd>, mute with <kbd>M</kbd>.</li>
+        <li>On a phone or tablet, use the on-screen buttons.</li>
+        <li>Saucers fly over a cow and beam it up. Shoot the saucer while it holds a cow and the cow drops safely back to the field for <b>+50</b>.</li>
+        <li>Clear a wave for a <b>herd bonus</b> of 100 per cow. One lost cow wanders back each wave.</li>
+        <li>From wave 2, saucers shoot back. You have 3 hearts. Lose every cow or every heart and it's over.</li>
+      </ul>
+    </section>
+    <footer>Original game, code-drawn pixel art, and synthesized sounds. <a href="https://github.com/Bigo47025/cosmic-rodeo">Source on GitHub</a> · MIT</footer>
+  </main>
+  <script src="game.js"></script>
+  <script src="render.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
