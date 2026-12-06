@@ -1,5 +1,5 @@
 // node tests/game.test.js
-const assert = require("assert"); const G = require("../game.js"); let n = 0;
+const assert = require("assert"); const G = require("../assets/js/game.js"); let n = 0;
 const t = (name, fn) => { fn(); n++; console.log("ok   " + name); };
 const run = (s, secs, inp) => { for (let i = 0; i < secs * 60; i++) G.step(s, typeof inp === "function" ? inp(s) : inp || {}, 1 / 60); return s; };
 
